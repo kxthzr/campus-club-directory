@@ -1,0 +1,57 @@
+[
+  {
+    "name": "Cloud Computing Club",
+    "category": "Technology",
+    "description": "Hands-on workshops on AWS, cloud architecture, and certification prep for students of all skill levels.",
+    "meetingInfo": "Wednesdays 6 PM, Engineering Building 112",
+    "contactEmail": "cloudclub@example.edu"
+  },
+  {
+    "name": "Chess Club",
+    "category": "Social",
+    "description": "Casual and competitive chess for every level. Boards provided; beginners are always welcome.",
+    "meetingInfo": "Fridays 4 PM, Student Center Lounge",
+    "contactEmail": "chess@example.edu"
+  },
+  {
+    "name": "International Student Association",
+    "category": "Cultural",
+    "description": "Celebrates cultures from around the world through food nights, festivals, and community events.",
+    "meetingInfo": "First Monday of each month, 5:30 PM, Global Center",
+    "contactEmail": "isa@example.edu"
+  },
+  {
+    "name": "Pre-Med Society",
+    "category": "Academic",
+    "description": "Supports students on the pre-health track with study groups, MCAT tips, and guest speakers.",
+    "meetingInfo": "Thursdays 7 PM, Science Hall 220",
+    "contactEmail": "premed@example.edu"
+  },
+  {
+    "name": "Habitat Volunteers",
+    "category": "Service",
+    "description": "Volunteer builds and community-service projects around the city every month.",
+    "meetingInfo": "Saturday build days, check email for locations",
+    "contactEmail": "habitat@example.edu"
+  },
+  {
+    "name": "Intramural Soccer",
+    "category": "Sports",
+    "description": "Co-ed recreational soccer league with fall and spring seasons. No experience required.",
+    "meetingInfo": "Sundays 2 PM, North Field"
+  },
+  {
+    "name": "Photography Collective",
+    "category": "Arts",
+    "description": "Photo walks, editing workshops, and an end-of-semester gallery show for student work.",
+    "meetingInfo": "Tuesdays 6 PM, Fine Arts 105",
+    "contactEmail": "photo@example.edu"
+  },
+  {
+    "name": "Women in Business",
+    "category": "Professional",
+    "description": "Networking, resume reviews, and mentorship connecting students with local business leaders.",
+    "meetingInfo": "Every other Wednesday 5 PM, Business Building 300",
+    "contactEmail": "wib@example.edu"
+  }
+]
