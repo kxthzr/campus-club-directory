@@ -1,0 +1,20 @@
+{
+  "name": "campus-club-directory",
+  "version": "1.0.0",
+  "description": "Campus Club Directory - a web app for browsing, searching, filtering and adding student organizations. Runs on Amazon EC2 and stores data in Amazon DynamoDB.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "author": "Kathir Rajesh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.700.0",
+    "@aws-sdk/lib-dynamodb": "^3.700.0",
+    "express": "^4.21.2"
+  }
+}
