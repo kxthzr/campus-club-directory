@@ -1,0 +1,22 @@
+# systemd service: keeps the Node.js app running and restarts it
+# automatically if it crashes or the EC2 instance reboots.
+# Installed to /etc/systemd/system/ by deploy/setup.sh
+
+[Unit]
+Description=Campus Club Directory (Node.js + DynamoDB)
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/campus-club-directory
+Environment=NODE_ENV=production
+Environment=PORT=3000
+Environment=AWS_REGION=us-east-2
+Environment=TABLE_NAME=CampusClubs
+ExecStart=/usr/bin/node server.js
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

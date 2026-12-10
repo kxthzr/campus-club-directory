@@ -1,0 +1,29 @@
+# Optional: create the DynamoDB table with AWS CloudFormation instead of
+# clicking through the console.
+#
+#   aws cloudformation deploy \
+#     --template-file deploy/dynamodb-table.yaml \
+#     --stack-name campus-club-directory-db \
+#     --region us-east-2
+
+AWSTemplateFormatVersion: '2010-09-09'
+Description: DynamoDB table for the Campus Club Directory application
+
+Resources:
+  CampusClubsTable:
+    Type: AWS::DynamoDB::Table
+    Properties:
+      TableName: CampusClubs
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions:
+        - AttributeName: clubId
+          AttributeType: S
+      KeySchema:
+        - AttributeName: clubId
+          KeyType: HASH
+
+Outputs:
+  TableName:
+    Value: !Ref CampusClubsTable
+  TableArn:
+    Value: !GetAtt CampusClubsTable.Arn
