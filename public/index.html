@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Club Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <h1>Campus Club Directory</h1>
+        <p class="tagline">Find. Connect. Get involved.</p>
+      </div>
+      <button id="openAddBtn" class="btn btn-primary">+ Add a Club</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Search and filter">
+      <input id="searchInput" type="search" placeholder="Search clubs by name or keyword..." aria-label="Search clubs">
+      <div id="categoryFilters" class="chips" role="group" aria-label="Filter by category"></div>
+    </section>
+
+    <p id="resultCount" class="result-count" aria-live="polite"></p>
+
+    <div id="statusMsg" class="status-msg" hidden></div>
+    <section id="clubGrid" class="grid" aria-label="Clubs"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span id="awsStatus" class="aws-status">Checking AWS connection...</span>
+      <span class="muted">Hosted on Amazon EC2 &middot; Data stored in Amazon DynamoDB</span>
+    </div>
+  </footer>
+
+  <!-- Add-a-club dialog -->
+  <dialog id="addDialog" class="dialog">
+    <form id="addForm" novalidate>
+      <h2>Add a Club</h2>
+
+      <label for="name">Club name *</label>
+      <input id="name" name="name" maxlength="80" required>
+      <small class="error" data-for="name"></small>
+
+      <label for="category">Category *</label>
+      <select id="category" name="category" required></select>
+      <small class="error" data-for="category"></small>
+
+      <label for="description">Description *</label>
+      <textarea id="description" name="description" rows="3" maxlength="500" required></textarea>
+      <small class="error" data-for="description"></small>
+
+      <label for="meetingInfo">Meeting time / location</label>
+      <input id="meetingInfo" name="meetingInfo" maxlength="120" placeholder="e.g. Tuesdays 6 PM, Library Room 204">
+      <small class="error" data-for="meetingInfo"></small>
+
+      <label for="contactEmail">Contact email</label>
+      <input id="contactEmail" name="contactEmail" type="email" placeholder="club@example.edu">
+      <small class="error" data-for="contactEmail"></small>
+
+      <p id="formError" class="error form-error"></p>
+
+      <div class="dialog-actions">
+        <button type="button" class="btn" id="cancelAddBtn">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="saveBtn">Save Club</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Club details dialog -->
+  <dialog id="detailDialog" class="dialog">
+    <div id="detailBody"></div>
+    <div class="dialog-actions">
+      <button type="button" class="btn" id="closeDetailBtn">Close</button>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
